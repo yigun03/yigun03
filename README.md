@@ -6,7 +6,7 @@
 
 - **학교** 한성대학교 3학년 (2028년 졸업 예정)
 - **트랙** 모바일소프트웨어, 웹공학
-- **요즘 하는 일** 테스트를 자동으로 만드는 AI 에이전트 개발
+- **요즘 하는 일** 요구사항 문서로 테스트의 정답을 정하는 AI 에이전트 [SpecOracle](https://github.com/yigun03/spec-oracle) 개발
 
 ## Tech Stack
 
@@ -78,7 +78,7 @@
 
 | 프로젝트 | 내용 | 기술 |
 |---|---|---|
-| **테스트 자동 생성 AI 에이전트**<br>2026.12 – 개발 중 · 개인 | 코드와 요구사항을 분석해 맞춤 테스트를 만들고 결과를 시각화 | Claude Code, Python, pytest, Gemini API, Next.js |
+| [**SpecOracle**](https://github.com/yigun03/spec-oracle)<br>2026.12 – 개발 중 · 개인 | 구현을 보지 않은 AI가 요구사항 문서로 테스트의 정답을 정하고, 다른 AI가 테스트를 작성·판정하는 멀티 에이전트 시스템 | Python, Gemini API, pytest, Hypothesis, FastAPI, React, Claude Code |
 | [**라이어 경매**](https://github.com/Liar-Game-Team/Liar-Auction)<br>2026.11 – 2026.12 · 2인 팀 | 서로를 속이며 진품을 찾는 2~6인 네트워크 게임. 감정서·소문 아이템과 최종 정산 담당 | Java, TCP Socket, Swing |
 
 ## AI Works
@@ -87,6 +87,7 @@
 |---|---|---|
 | **Gemini 코드 리뷰 자동화** | PR을 심각도별로 평가하고 치명적인 문제가 있으면 병합을 차단. 오탐을 줄이고 프롬프트 인젝션 방어와 대체 모델 전환까지 구현 | [Code](https://github.com/BUTILL/BUTILL_BE/blob/main/.github/scripts/ai_review.py) |
 | **AI 협업 하네스** | 팀원과 Claude, ChatGPT가 함께 따르는 개발 규칙을 만들고, 테스트와 AI 리뷰를 통과해야 병합되게 구성 | [Rules](https://github.com/BUTILL/BUTILL_BE/blob/main/CONVENTION.md) |
+| **SDD 개발 하네스** | 요구사항 문서를 먼저 쓰고, 코드를 고칠 때마다 테스트를 자동으로 돌리는 훅과 구현을 요구사항과 대조하는 검토 에이전트를 구성. CI를 통과해야 병합 | [CLAUDE.md](https://github.com/yigun03/spec-oracle/blob/main/CLAUDE.md) |
 | **AI 결과를 이해하기 쉽게** | 위험 점수와 판단 근거를 보여 주고, AI 일부가 멈추면 빠진 검사를 안내 | [#127](https://github.com/SafeFam/SafeFam_FE/pull/127) [#99](https://github.com/SafeFam/SafeFam_FE/pull/99) |
 | **대응 챗봇 연동** | 스미싱을 당했을 때 할 일을 묻고 답하는 앱 화면 | [#87](https://github.com/SafeFam/SafeFam_FE/pull/87) |
 
