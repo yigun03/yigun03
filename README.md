@@ -162,3 +162,25 @@
 
 - **2026 공학경진대회** 본선 진출 및 입상 · SafeFam
 - **2026 기업연계 SW캡스톤디자인** 인기상 · BUTILL
+
+## Certifications
+
+<details>
+<summary><b>Claude Code 101</b> · Claude Academy · 2026.12</summary>
+<br>
+
+<a href="https://academy.claude.com/verify/302e240126dacd79324963231cad3fcd"><img src="assets/claude-code-101.png" width="600" alt="Claude Code 101 수료 배지"></a>
+
+[배지 확인하기](https://academy.claude.com/verify/302e240126dacd79324963231cad3fcd)
+
+</details>
+
+<details>
+<summary><b>AI Fluency for builders</b> · Claude Academy · 2026.12</summary>
+<br>
+
+<a href="https://academy.claude.com/verify/ed0954fe03ae052426374e0e4daea1b4"><img src="assets/ai-fluency-for-builders.png" width="600" alt="AI Fluency for builders 수료 배지"></a>
+
+[배지 확인하기](https://academy.claude.com/verify/ed0954fe03ae052426374e0e4daea1b4)
+
+</details>
