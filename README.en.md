@@ -85,6 +85,7 @@ Hi, I'm **Leegun Kwon**. I build apps, websites, and servers, and I enjoy using 
 | Project | Description | Stack |
 |---|---|---|
 | [**SpecOracle**](https://github.com/yigun03/spec-oracle)<br>2026.12 – in progress · Solo | A multi-agent system where an AI that never sees the implementation decides the expected results from the requirements, and other AIs write and judge the tests | Python, Gemini API, pytest, Hypothesis, FastAPI, React, Claude Code |
+| [**Evidence Capture**](https://github.com/yigun03/evidence-capture-extension)<br>2026.12 – in progress · Solo | A Chrome extension for collecting evidence: one click saves a web page's screenshot, URL, timestamp, and HTML, with hashes so later changes can be detected | JavaScript, Chrome Extension, Claude Code |
 | [**Liar Auction**](https://github.com/Liar-Game-Team/Liar-Auction)<br>2026.11 – 2026.12 · Team of 2 | A 2–6 player network game of bluffing to find the genuine artworks. I built the appraisal and rumor items and the final settlement | Java, TCP Socket, Swing |
 
 ## AI Works

@@ -85,6 +85,7 @@
 | プロジェクト | 概要 | 技術 |
 |---|---|---|
 | [**SpecOracle**](https://github.com/yigun03/spec-oracle)<br>2026.12 – 開発中 · 個人 | 実装を見ていない AI が要件ドキュメントからテストの正解を決め、別の AI がテストの作成と判定を行うマルチエージェントシステム | Python, Gemini API, pytest, Hypothesis, FastAPI, React, Claude Code |
+| [**Evidence Capture**](https://github.com/yigun03/evidence-capture-extension)<br>2026.12 – 開発中 · 個人 | ボタン1つで Web ページの画面・URL・日時・HTML を保存し、ハッシュで改変の有無を確認できるようにする証拠保全用の Chrome 拡張機能 | JavaScript, Chrome Extension, Claude Code |
 | [**ライアーオークション**](https://github.com/Liar-Game-Team/Liar-Auction)<br>2026.11 – 2026.12 · 2人チーム | 互いをだましながら本物を見つける2〜6人用ネットワークゲーム。鑑定書・うわさアイテムと最終精算を担当 | Java, TCP Socket, Swing |
 
 ## AI Works
