@@ -1,5 +1,11 @@
 <img src="assets/header.svg" width="100%" alt="Leegun Kwon">
 
+<div align="center">
+
+**한국어** · [日本語](./README.ja.md) · [English](./README.en.md)
+
+</div>
+
 ## About Me
 
 안녕하세요, **권이건**입니다. 앱과 웹, 서버를 만들고 AI로 반복되는 일을 자동화하는 데 관심이 많습니다.
